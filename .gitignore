@@ -1,0 +1,38 @@
+# 密钥与环境变量
+.env
+.env.*
+!.env.example
+
+# 真实客户 Brief 与业务达人名单/报价表
+brief.txt
+*brief*.txt
+*.xlsx
+*.xls
+*.csv
+!examples/sample_brief.txt
+!examples/sample_input.xlsx
+
+# 审号脚本输出与本地 API 缓存
+output/
+.cache/
+
+# 本地运行时数据与数据库
+var/
+UserData/
+*.db
+*.sqlite
+*.sqlite3
+
+# 内部复盘汇报稿
+*_REPORT_*.md
+04_reports/
+
+# 打包产物、安装包与补丁
+portable-delivery*/
+*.zip
+*.exe
+*.nupkg
+*.bundle
+*.patch
+__pycache__/
+*.pyc
